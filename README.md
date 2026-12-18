@@ -70,8 +70,9 @@ scheme does too, except code comments, which are kept a little dimmer on purpose
 | Text muted | `#47607a` | Secondary text, icons |
 | Text faint | `#52677d` | Hints, finished tasks, file-type tags |
 | Accent | `#0369a1` | Links, selection, focus |
-| Accent hover | `#0284c7` | Hover and active states |
-| Teal | `#0e7490` | Inline code, tags |
+| Accent hover | `#0e7490` | Hover and active states |
+| Inline code | `#0b5f75` | Inline code and code properties |
+| Tags | `#075985` | Tags, headings 1, table headers |
 | Green | `#047857` | Strings, success |
 | Border | `#c9d7e5` | Dividers and outlines |
 
