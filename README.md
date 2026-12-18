@@ -4,21 +4,43 @@ A free dark and light theme for [Obsidian](https://obsidian.md): deep navy surfa
 steel-blue text and a cyan accent in dark, and a cool white with the same blue in light.
 It is built from Obsidian's own CSS variables, and it makes no network requests.
 
-![Hacker Blue in Obsidian](screenshot.png)
+![Hacker Blue, dark](screenshot.png)
 
-Dark, Obsidian default on the left and Hacker Blue on the right:
+![Hacker Blue, light](screenshots/light.png)
+
+## Features
+
+**Dark and light, side by side.** Dark is deep navy with steel-blue text and a cyan accent. Light is a cool white with the same blue.
+
+![Dark and light side by side](screenshots/light-dark.png)
+
+**Obsidian's default theme next to Hacker Blue, dark.**
 
 ![Default and Hacker Blue, dark](screenshots/compare.png)
 
-Light:
+**The same comparison in light.**
 
 ![Default and Hacker Blue, light](screenshots/compare-light.png)
 
-Also: [light and dark side by side](screenshots/light-dark.png), [the default theme alone](screenshots/default.png), [Hacker Blue light](screenshots/light.png).
+**Code blocks, inline code and callouts.**
 
-More views: [code and callouts](screenshots/code-callouts.png),
-[graph](screenshots/graph.png), [canvas](screenshots/canvas.png) and
-[phone layout](screenshots/phone-note.png).
+![Code and callouts](screenshots/code-callouts.png)
+
+**Graph view.**
+
+![Graph view](screenshots/graph.png)
+
+**Canvas.**
+
+![Canvas](screenshots/canvas.png)
+
+**On your phone.** The mobile layout is themed too.
+
+<p>
+<img src="screenshots/phone-note.png" alt="A note on a phone" width="32%">
+<img src="screenshots/phone-callouts.png" alt="Callouts on a phone" width="32%">
+<img src="screenshots/phone-files.png" alt="The file list on a phone" width="32%">
+</p>
 
 ## Install
 
@@ -35,46 +57,11 @@ More views: [code and callouts](screenshots/code-callouts.png),
 
 Checked on Obsidian 1.15 on desktop and in the app's phone layout.
 
-## Colours
+## Light and dark
 
 Choose Light or Dark under **Settings → Appearance → Base color scheme**. In the Light
 scheme every text and accent colour reaches WCAG AA contrast (4.5:1 or more). The Dark
 scheme does too, except code comments, which are kept a little dimmer on purpose (about 3.3:1).
-
-### Dark
-
-| Token | Value | Used for |
-|---|---|---|
-| Background | `#070b12` | Editor and workspace |
-| Background alt. | `#0b111a` | Menus, dialogs, title bar |
-| Panel | `#0f1722` | Secondary surfaces |
-| Sidebar | `#09101a` | Ribbon, file explorer, side bars |
-| Text | `#d7e3f4` | Body text |
-| Text muted | `#7f93ab` | Secondary text, icons |
-| Text faint | `#6f8399` | Hints, finished tasks, file-type tags |
-| Code comment | `#55677c` | Comments in code blocks |
-| Accent | `#38bdf8` | Links, selection, focus |
-| Accent hover | `#22d3ee` | Hover and active states |
-| Accent deep | `#0ea5e9` | Pressed states |
-| Green | `#34d399` | Strings, success |
-| Border | `#1d2b3d` | Dividers and outlines |
-
-### Light
-
-| Token | Value | Used for |
-|---|---|---|
-| Background | `#f4f8fc` | Editor and workspace |
-| Panel | `#ffffff` | Cards and menus |
-| Sidebar | `#e9f0f7` | Ribbon, file explorer, side bars |
-| Text | `#0b1b2e` | Body text |
-| Text muted | `#47607a` | Secondary text, icons |
-| Text faint | `#52677d` | Hints, finished tasks, file-type tags |
-| Accent | `#0369a1` | Links, selection, focus |
-| Accent hover | `#0e7490` | Hover and active states |
-| Inline code | `#0b5f75` | Inline code and code properties |
-| Tags | `#075985` | Tags, headings 1, table headers |
-| Green | `#047857` | Strings, success |
-| Border | `#c9d7e5` | Dividers and outlines |
 
 ## Notes
 
@@ -82,12 +69,9 @@ scheme does too, except code comments, which are kept a little dimmer on purpose
   `.theme-dark` or `.theme-light`, so snippets and plugins can override any part of it.
 - No fonts, images or scripts are loaded from the network, and there is no telemetry.
 
-## Changes in 1.1.0
+## Changes
 
-- New light colour scheme.
-- The active tab joins the note below it with clean curved corners.
-- Inline code in Live Preview, keyboard keys, callouts, the graph and canvas were refined
-  in both schemes.
+See the [changelog](CHANGELOG.md) for what changed in each version; 1.1.0 shows each change with before and after pictures.
 
 Found a view that looks off? Open an issue with a screenshot.
 
