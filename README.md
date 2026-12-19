@@ -77,7 +77,7 @@ Found a view that looks off? Open an issue with a screenshot.
 
 ## Support
 
-The theme is free. If you like it, you can [support Hacker Blue](https://whop.com/checkout/plan_2HJqlRHkHVJGh).
+The theme is free. If you like it, you can [support Hacker Blue](https://hackerblue.dev/support).
 
 ## About the other Hacker Blue themes
 
