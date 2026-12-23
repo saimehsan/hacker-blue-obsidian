@@ -43,6 +43,7 @@ body {
 	--hb-code-border:   #14304a;
 	--hb-ink:           #06121d;
 	--hb-on-accent:     #06121d;
+	--hb-hover-text:    #22d3ee;
 	--hb-hover:         rgba(56, 189, 248, 0.08);
 	--hb-active:        rgba(56, 189, 248, 0.14);
 	--hb-glow:          rgba(56, 189, 248, 0.18);
@@ -104,6 +105,8 @@ body {
 	--hb-code-border:   #bccfe0;
 	--hb-ink:           #ffffff;
 	--hb-on-accent:     #ffffff;
+	/* Darker than --hb-cyan: this sits on tinted hover and selected rows. */
+	--hb-hover-text:    #0b5f75;
 	--hb-hover:         rgba(3, 105, 161, 0.07);
 	--hb-active:        rgba(3, 105, 161, 0.12);
 	--hb-glow:          transparent;
@@ -162,7 +165,7 @@ body {
 	--interactive-accent: var(--hb-blue);
 	--interactive-accent-hover: var(--hb-cyan);
 	--text-accent: var(--hb-blue);
-	--text-accent-hover: var(--hb-cyan);
+	--text-accent-hover: var(--hb-hover-text);
 	--text-on-accent: var(--hb-on-accent);
 
 	/* --- Surfaces ------------------------------------------------------- */
@@ -195,11 +198,11 @@ body {
 	/* --- Links ---------------------------------------------------------- */
 
 	--link-color: var(--hb-blue);
-	--link-color-hover: var(--hb-cyan);
+	--link-color-hover: var(--hb-hover-text);
 	--link-external-color: var(--hb-link-ext);
-	--link-external-color-hover: var(--hb-cyan);
+	--link-external-color-hover: var(--hb-hover-text);
 	--link-unresolved-color: var(--hb-muted);
-	--link-unresolved-opacity: 0.7;
+	--link-unresolved-opacity: 1;
 
 	/* --- Headings ------------------------------------------------------- */
 
@@ -240,7 +243,7 @@ body {
 	/* --- Tags and pills ------------------------------------------------- */
 
 	--tag-color: var(--hb-sky);
-	--tag-color-hover: var(--hb-cyan);
+	--tag-color-hover: var(--hb-hover-text);
 	--tag-background: rgba(var(--hb-tint), 0.12);
 	--tag-background-hover: rgba(var(--hb-tint), 0.20);
 	--tag-border-color: rgba(var(--hb-tint), 0.25);
@@ -251,7 +254,7 @@ body {
 	--tag-radius: 999px;
 
 	--pill-color: var(--hb-sky);
-	--pill-color-hover: var(--hb-cyan);
+	--pill-color-hover: var(--hb-hover-text);
 	--pill-background: rgba(var(--hb-tint), 0.12);
 	--pill-background-hover: rgba(var(--hb-tint), 0.20);
 	--pill-border-color: rgba(var(--hb-tint), 0.25);
@@ -271,7 +274,7 @@ body {
 	--metadata-property-background-hover: rgba(var(--hb-tint), 0.05);
 	--metadata-property-background-active: var(--hb-active);
 	--metadata-label-text-color: var(--hb-sky);
-	--metadata-label-text-color-hover: var(--hb-cyan);
+	--metadata-label-text-color-hover: var(--hb-hover-text);
 	--metadata-input-text-color: var(--hb-text);
 
 	/* --- Tables --------------------------------------------------------- */
@@ -332,9 +335,9 @@ body {
 	/* --- Navigation and sidebars ---------------------------------------- */
 
 	--nav-item-color: var(--hb-nav);
-	--nav-item-color-hover: var(--hb-cyan);
+	--nav-item-color-hover: var(--hb-hover-text);
 	--nav-item-color-active: var(--hb-nav-active);
-	--nav-item-color-selected: var(--hb-cyan);
+	--nav-item-color-selected: var(--hb-hover-text);
 	--nav-item-background-hover: var(--hb-hover);
 	--nav-item-background-active: var(--hb-active);
 	--nav-item-background-selected: var(--hb-active);
@@ -343,7 +346,7 @@ body {
 	--nav-indentation-guide-color: var(--hb-border);
 
 	--vault-profile-color: var(--hb-muted);
-	--vault-profile-color-hover: var(--hb-cyan);
+	--vault-profile-color-hover: var(--hb-hover-text);
 
 	/* --- Menus, dialogs, prompts ---------------------------------------- */
 
@@ -444,6 +447,30 @@ body {
 	overflow: hidden;
 }
 
+/* Links to missing notes stay readable on a highlight. */
+:is(.theme-dark, .theme-light) mark,
+:is(.theme-dark, .theme-light) .cm-highlight {
+	--link-unresolved-color: var(--hb-nav);
+}
+
+/* Obsidian fades these; at full strength they stay readable. */
+:is(.theme-dark, .theme-light) .token.namespace,
+:is(.theme-dark, .theme-light) .titlebar-text,
+:is(.theme-dark, .theme-light) .modal-sidebar-list-item.is-active .u-muted,
+:is(.theme-dark, .theme-light) .sync-history-list-item .version-group-container .version-group-item.is-active .u-muted {
+	opacity: 1;
+}
+
+/* The open version in Sync history sits on a tint here, not on the accent, so its detail takes the row's colour. */
+:is(.theme-dark, .theme-light) .sync-history-list-item .version-group-container .version-group-item.is-active .u-muted {
+	color: inherit;
+}
+
+/* Code annotations are not comments, so they are not dimmed like them. */
+:is(.theme-dark, .theme-light) .cm-s-obsidian .cm-hmd-codeblock.cm-meta {
+	color: var(--hb-muted);
+}
+
 /* Links pick up a faint signal glow on hover. */
 :is(.theme-dark, .theme-light) .internal-link:hover,
 :is(.theme-dark, .theme-light) .external-link:hover {
@@ -466,7 +493,7 @@ body {
 :is(.theme-dark, .theme-light) .menu-item.selected,
 :is(.theme-dark, .theme-light) .suggestion-item.is-selected {
 	background-color: var(--hb-active);
-	color: var(--hb-cyan);
+	color: var(--hb-hover-text);
 }
 
 :is(.theme-dark, .theme-light) .tooltip {

@@ -1,7 +1,6 @@
 # Hacker Blue
 
-A free dark and light theme for [Obsidian](https://obsidian.md): deep navy surfaces,
-steel-blue text and a cyan accent in dark, and a cool white with the same blue in light.
+A free dark and light theme for [Obsidian](https://obsidian.md).
 It is built from Obsidian's own CSS variables, and it makes no network requests.
 
 ![Hacker Blue, dark](screenshot.png)
@@ -10,7 +9,7 @@ It is built from Obsidian's own CSS variables, and it makes no network requests.
 
 ## Features
 
-**Dark and light, side by side.** Dark is deep navy with steel-blue text and a cyan accent. Light is a cool white with the same blue.
+**Dark and light, side by side.** The theme follows Obsidian's Light and Dark appearance.
 
 ![Dark and light side by side](screenshots/light-dark.png)
 
@@ -60,8 +59,9 @@ Checked on Obsidian 1.15 on desktop and in the app's phone layout.
 ## Light and dark
 
 Choose Light or Dark under **Settings → Appearance → Base color scheme**. In the Light
-scheme every text and accent colour reaches WCAG AA contrast (4.5:1 or more). The Dark
-scheme does too, except code comments, which are kept a little dimmer on purpose (about 3.3:1).
+scheme text reaches WCAG AA contrast (4.5:1 or more), including links to notes that do not
+exist yet. The Dark scheme does too, except comments in code and in the editor, which are kept a
+little dimmer on purpose (about 3.3:1).
 
 ## Notes
 
@@ -71,7 +71,7 @@ scheme does too, except code comments, which are kept a little dimmer on purpose
 
 ## Changes
 
-See the [changelog](CHANGELOG.md) for what changed in each version; 1.1.0 shows each change with before and after pictures.
+See the [changelog](CHANGELOG.md) for what changed in each version, with before and after pictures from 1.1.0 on.
 
 Found a view that looks off? Open an issue with a screenshot.
 
